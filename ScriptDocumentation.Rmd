@@ -1,0 +1,29 @@
+---
+title: "Script Documentation"
+output: html_document
+---
+
+# Purpose
+
+This script performs a simple analysis using the built-in `mtcars` dataset.
+
+## Inputs
+
+- Built-in dataset: `mtcars`
+
+## Outputs
+
+- First six rows of the dataset
+- Summary statistics
+
+## Code
+
+```{r}
+data(mtcars)
+head(mtcars)
+summary(mtcars)
+```
+
+## Notes
+
+This script is for learning basic R documentation.
